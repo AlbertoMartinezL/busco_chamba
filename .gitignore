@@ -1,0 +1,31 @@
+# --- Datos personales: nunca se suben ---
+# Claves y configuración local (la plantilla .env.example sí se sube)
+.env
+.env.*
+!.env.example
+# Base de datos con tus vacantes y CV subido
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+cv_subido.*
+# CVs y documentos sueltos
+*.pdf
+*.docx
+
+# --- Generados ---
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+busco_chamba.zip
+*.log
+
+# --- Editor / sistema ---
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+.DS_Store
